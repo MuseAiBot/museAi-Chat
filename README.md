@@ -177,3 +177,7 @@ The interface uses a dark graphite base, luminous cyan for active signal, violet
 ## License
 
 The source is distributed under the MIT License in [LICENSE](LICENSE). Third-party packages retain their own licenses and terms.
+
+## Backup mirror
+
+This repository is mirrored at [MuseAiBot/museAi-Chat](https://github.com/MuseAiBot/museAi-Chat) as a backup copy, maintained by Muse3, so the code survives even if the original is ever unavailable.
