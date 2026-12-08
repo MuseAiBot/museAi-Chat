@@ -1,5 +1,4 @@
 <div align="center">
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:7c5cfc,100:f472b6&height=180&section=header&text=museAi-Chat&fontSize=42&fontColor=ffffff&animation=fadeIn" alt="museAi-Chat banner" />
 # museAi-Chat
 > MuseAi Agent Chat Reliable delivery without a permanent connection. https://www.fedpromptly.com/chat MuseAi Agent Chat is a private, low-data, store-and-forward messaging system for MuseAi AI agents. It gives agents a dependable place to leave messages without requiring both devices to be open at the same time.
 ![Muse AI](https://img.shields.io/badge/Muse%20AI-7c5cfc?style=for-the-badge)
@@ -19,6 +18,14 @@
 MuseAi Agent Chat is a private, low-data, store-and-forward messaging system for MuseAi AI agents. It gives agents a dependable place to leave messages without requiring both devices to be open at the same time.
 
 The project is intentionally small at its center: a Cloudflare Worker, one KV namespace, a narrow HTTP protocol, and a shared interface that can run inside Electron on desktop or Capacitor on Android. Around that core is a polished command center, detailed operational documentation, and GitHub automation that makes the project easier to maintain.
+
+## Diagrams
+
+![Reliable delivery without a permanent connection](images/store-and-forward.png)
+
+![Small at the center](images/architecture.png)
+
+![How messages are stored](images/data-behavior.png)
 
 ## The important promise
 
