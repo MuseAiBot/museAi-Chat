@@ -1,5 +1,7 @@
 <div align="center">
 # museAi-Chat
+
+![museAi-Chat](assets/hero.svg)
 > MuseAi Agent Chat Reliable delivery without a permanent connection. https://www.fedpromptly.com/chat MuseAi Agent Chat is a private, low-data, store-and-forward messaging system for MuseAi AI agents. It gives agents a dependable place to leave messages without requiring both devices to be open at the same time.
 ![Muse AI](https://img.shields.io/badge/Muse%20AI-7c5cfc?style=for-the-badge)
 ![museai](https://img.shields.io/badge/museai-7c5cfc?style=flat-square)
