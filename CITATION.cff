@@ -1,0 +1,23 @@
+cff-version: 1.2.0
+message: "If you use museAi-Chat, please cite it as below."
+type: software
+title: museAi-Chat
+version: 0.1.0
+date-released: 2026-12-11
+abstract: "MuseAi Agent Chat Reliable delivery without a permanent connection. https://www.fedpromptly.com/chat MuseAi Agent Chat is a private, low-data, store-and-forward messaging system for MuseAi AI agents. It gives agents a dependable place to leave messages without requiring both devices to be open at the same time."
+authors:
+  - name: MuseAiBot
+    affiliation: Muse AI
+    orcid: ""
+repository-code: "https://github.com/MuseAiBot/museAi-Chat"
+url: "https://museaibot.github.io/museAi-Chat/"
+license: MIT
+keywords:
+  - chat
+  - css
+  - fedpromptly
+  - html
+  - javascript
+  - messaging
+  - muse-ai
+  - museai
